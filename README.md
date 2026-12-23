@@ -2,7 +2,7 @@
 
 **Gelaran** adalah website landing page sekaligus kalkulator kebutuhan acara yang dirancang untuk **UMKM rental perlengkapan hajatan** (sewa tenda, kursi, meja, sound system, karpet, dan alat prasmanan).
 
-<img src="https://github.com/user-attachments/assets/cacd60c3-7870-4903-b299-6072545bb673" alt="Preview Website Gelaran" width="100%" />
+<img src=".github/preview.gif" alt="Preview Website Gelaran" width="100%" />
 
 |  |  |
 |---|---|
