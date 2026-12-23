@@ -51,7 +51,7 @@ Gelaran adalah **konsep brand** yang dibuat untuk Kompetisi VibeIT 2026, bukan u
 Untuk memahami masalah yang ingin diselesaikan, tim melakukan wawancara lisan dengan salah satu pelaku usaha rental hajatan pada 21 Desember 2026. Hasilnya dipakai sebagai gambaran kebutuhan, bukan sebagai sumber angka di website.
 
 
-Logo Gelaran dibuat dengan bantuan generator gambar AI dari OpenAI Image generator, lalu diolah (latar transparan dan penyesuaian warna) oleh kami. Font: **National Park** (Copyright The National Park Project Authors) dan **Golos Text** (Alexandra Korolkova dan Vitaly Kuzmin, Paratype), keduanya berlisensi [SIL Open Font License 1.1](https://openfontlicense.org/).
+Logo dan seluruh 29 gambar ilustrasi di website Gelaran (`hero.jpg`, katalog, paket, pemasangan, jaminan, pengiriman, galeri termasuk `trip-7.jpg`, FAQ, dan lokasi gudang) dibuat menggunakan **ChatGPT Image 2.5** (AI-generated, bebas lisensi/hak cipta) berdasarkan brief dan prompt dari tim. Logo kemudian diolah ulang (latar transparan dan penyesuaian warna) oleh kami. Font: **National Park** (Copyright The National Park Project Authors) dan **Golos Text** (Alexandra Korolkova dan Vitaly Kuzmin, Paratype), keduanya berlisensi [SIL Open Font License 1.1](https://openfontlicense.org/).
 
 ## Fitur Utama
 
@@ -65,7 +65,7 @@ Logo Gelaran dibuat dengan bantuan generator gambar AI dari OpenAI Image generat
 
 - **Alat AI yang dipakai:**
   - **Claude (Anthropic), melalui claude.ai:** analisis panduan lomba, diskusi pemilihan UMKM dan template, perancangan identitas brand, penyuntingan template (warna, font, teks, struktur halaman), pembuatan kalkulator kebutuhan, animasi penanda indeks katalog, perbaikan tampilan di laptop dan HP, serta penyusunan README dan dokumen pendukung.
-  - **Generator gambar AI untuk logo:** OpenAI Image Generator. Brief dan prompt logo dirancang bersama Claude, lalu hasilnya diolah (latar transparan, penyesuaian warna) dan dipasang di website.
+  - **Generator gambar AI (ChatGPT Image 2.5):** digunakan untuk membuat logo Gelaran serta seluruh **29 gambar ilustrasi** di website (hero, katalog barang, paket acara, proses pemasangan, 6 pengecekan kualitas, armada pengiriman, galeri dokumentasi, FAQ, dan gudang) agar seluruh aset visual seragam dan bebas lisensi. Brief dan prompt dirancang oleh tim, lalu logo diolah ulang (latar transparan dan penyesuaian warna) sebelum dipasang.
   - **Antigravity Agent (Google Gemini):** migrasi proyek dari `index.html` tunggal ke **Next.js (App Router) + TypeScript** dengan struktur modular (`src/app/`, `src/scripts/`, `src/styles/`), penyempurnaan UI/UX (kalkulator `100svh`, navbar pill-rounded, penyesuaian border-radius), penambahan fitur **pilih tanggal & rentang tanggal otomatis** ke pesan WhatsApp, penggantian 29 foto dan teks placeholder menjadi konten Gelaran, optimasi performa gambar (`next/image` AVIF/WebP, `sizes` responsif, `priority`, dan `loading="eager"` untuk animasi GSAP), hingga push GitHub dan deploy produksi ke Vercel.
 - **Alur kerja:**
   1. Membaca panduan lomba dan menentukan kriteria yang dinilai.
@@ -77,7 +77,7 @@ Logo Gelaran dibuat dengan bantuan generator gambar AI dari OpenAI Image generat
   7. Membuat logo dengan generator gambar AI, mengolahnya, dan memasangnya di navbar dan footer.
   8. Bermigrasi dari `index.html` tunggal ke arsitektur **Next.js + TypeScript** bersama Antigravity Agent agar kode lebih terstruktur, modular, dan siap produksi tanpa mengubah tampilan maupun animasi GSAP/Lenis.
   9. Iterasi UI & fitur secara *vibe coding*: menyempurnakan proporsi kalkulator agar pas 1 layar (`100svh`), memperhalus sudut kotak dan pill navbar, serta menambahkan pemilih tanggal mulai acara yang otomatis menghitung rentang tanggal sewa ke WhatsApp.
-  10. Mengintegrasikan seluruh 29 foto asli dan konten fiktif Gelaran, lalu mengoptimalkan kecepatan muat gambar menggunakan `next/image` (AVIF/WebP) dan eager-loading khusus section animasi GSAP.
+  10. Mengintegrasikan seluruh 29 gambar ilustrasi hasil generasi **ChatGPT Image 2.5** (serta mengganti `trip-centre.jpg` ke `trip-7.jpg`) dan konten fiktif Gelaran, lalu mengoptimalkan kecepatan muat gambar menggunakan `next/image` (AVIF/WebP) dan eager-loading khusus section animasi GSAP.
   11. Pengujian build produksi, responsivitas layar laptop dan HP, serta deployment ke Vercel.
   12. Dokumentasi (README, preview GIF, dan kredit) serta pengumpulan.
 - **Contoh prompt yang paling berpengaruh** (ditulis apa adanya dari percakapan tim dengan AI):
@@ -149,78 +149,9 @@ Struktur halaman dikembangkan dari template **"Outdoor gear rental"** oleh [8B](
 
 **Perubahan oleh tim:** identitas brand Gelaran (nama, tagline, palet 3 warna, bentuk lengkung gapura, logo), seluruh konten dalam Bahasa Indonesia, kalkulator kebutuhan, integrasi pesan WhatsApp, penanda indeks katalog dengan efek magnetik, serta logo di navbar dan footer. Konversi ke Next.js dan TypeScript, fitur rentang tanggal otomatis, optimasi gambar, serta deployment ke Vercel dikerjakan oleh tim bersama **Antigravity Agent (Google Gemini)** melalui iterasi *vibe coding*.
 
-## Image Sources
+## Sumber Gambar (Image Sources)
 
-### Hero
+Seluruh **29 gambar ilustrasi** yang tampil di website (`public/images/`)—meliputi `hero.jpg`, `kit-*`, `pack-*`, `fit-*`, `care-*`, `route-kirim.jpg`, `trip-1.jpg` sampai `trip-7.jpg`, `faq.jpg`, dan `visit-gudang.jpg`—adalah **100% AI-generated menggunakan ChatGPT Image 2.5** berdasarkan prompt yang disusun oleh tim, sehingga bebas dari masalah hak cipta pihak ketiga.
 
-| Filename | Source |
-|---|---|
-| `hero.jpg` | [MBO Indonesia](https://1.bp.blogspot.com/-5SRAN3mXxYk/U355odfQ33I/AAAAAAAAC6s/YTw1QVqBp9k/s1600/sewa-alat-pesta-bali.JPG) |
-
-### Katalog (#kit)
-
-| Filename | Source |
-|---|---|
-| `kit-tenda.jpg` | [Mbizmarket](https://img.mbizmarket.co.id/products/thumbs/800x800/2022/10/27/99d86ea1208f49d908ed9dd6b884cb50.jpg) |
-| `kit-kursi.jpg` | [Sancho Cahaya Pesta](https://sanchocahayapesta.co.id/images/speasyimagegallery/albums/9/images/tenda-standar.jpg) |
-| `kit-meja.jpg` | [Mbizmarket](https://img.mbizmarket.co.id/products/thumbs/800x800/2023/11/07/7b610e2ecbbaf8128ae66a466734c479.jpg) |
-| `kit-sound.jpg` | [Parto](https://image-asset.parto.id/i/n5/63b972e09a66f91172707be8f296494a.jpg) |
-| `kit-karpet.jpg` | https://www.cakrawala.co/budaya/77511123775/ribuan-jamaah-hadiri-puncak-haul-ke-125-kh-muhammad-sholeh-tsani-bungah-gresik |
-| `kit-prasmanan.jpg` | [Detik Food](https://awsimages.detik.net.id/community/media/visual/2025/12/25/kambing-guling-akikah-ludes-dibungkus-tamu-serakah-curhatan-ibu-ini-viral-1766638740926.png?w=800) |
-
-### Paket (#packs)
-
-| Filename | Source |
-|---|---|
-| `pack-syukuran.jpg` | [Wix - Photo Source](https://static.wixstatic.com/media/420f35_4377abc6df1447eea908bbda39f91785~mv2.jpg/v1/fill/w_980%2Ch_625%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/420f35_4377abc6df1447eea908bbda39f91785~mv2.jpg) |
-| `pack-pengajian.jpg` | [JPNN Lampung](https://cloud.jpnn.com/photo/lampung/news/normal/2022/06/05/suasana-pengajian-di-pondak-pesantren-foto-humas-pemkab-lamb-thso.jpg) |
-| `pack-khitanan.jpg` | [Venta](https://storage.venta.id/venta-bucket/koleksiImage/6HwiDiWpV5IZEcSeyCAVDgHzog1bhUhJJGFM69ol.jpg) |
-| `pack-pernikahan.jpg` | [Blog - Tenda Dekorasi Prasmanan](https://1.bp.blogspot.com/-UlsjQ5kFUx4/X4-3d4FDbMI/AAAAAAAAOmU/tX3L1cBYhs4M2Uvbc-7hdQM6Hh3w7jJIwCLcBGAsYHQ/s1600/tenda%2Bdekorasi%2Bprasmanan.jpg) |
-
-### Fitting (#fitting)
-
-| Filename | Source |
-|---|---|
-| `fitting-ukur.jpg` | [Mbizmarket - Pemasangan Tenda](https://img.mbizmarket.co.id/products/thumbs/800x800/2024/05/03/5940dec73eca12b04e2770d5360262c5.jpg) |
-| `fitting-sound.jpg` | [Mbizmarket - Sound System](https://img.mbizmarket.co.id/products/thumbs/800x800/2023/09/04/ccce52642a50b91d176ffe0fd09aad37.jpg) |
-
-### Jaminan 6 Pengecekan (#care)
-
-| Filename | Source |
-|---|---|
-| `care-bersih.jpg` | [Photo Source](https://cdn.shopify.com/s/files/1/0770/9428/9660/articles/tuinmeubel_2.jpg?v=1763040334) |
-| `care-kering.jpg` | [EcoFlow](https://ecoflow-service-eu-cdn.ecoflow.com/configurable/images/1759127974222/clean-a-tent-2.jpg) |
-| `care-rangka.jpg` | [Cort.ro](https://gomagcdn.ro/domains2/cort.ro/files/product/large/cort-evenimente-3-x-8-m-eco-98182297155449966334179560876122759232.jpg) |
-| `care-terpal.jpg` | [Overlanding Co](https://overlandingco.com/cdn/shop/files/S8e26fbe71554404db28f281118407511u.webp?v=1753416398&width=1445) |
-| `care-kabel.jpg` | [Photo Source](https://cdn.ecommercedns.uk/files/2/252792/2/49469982/d961230-51.png) |
-| `care-perbaikan.jpg` | [iFixit](https://guide-images.cdn.ifixit.com/igi/OVXaYVUtBCb5AKyZ.medium) |
-
-### Pengiriman (#routes)
-
-| Filename | Source |
-|---|---|
-| `routes-kirim.jpg` | [TriTenda](https://www.tritenda.com/assets/img/cabang/murdai/gallery-4.jpg) |
-
-### Galeri (#trips)
-
-| Filename | Source |
-|---|---|
-| `trip-1.jpg` | [Habateras](https://cdn.habateras.com/files/images/20240930-whatsapp-image-2024-09-29-at-20-58-31.jpeg) |
-| `trip-2.jpg` | https://food.detik.com/info-kuliner/d-8277696/kambing-guling-akikah-ludes-dibungkus-tamu-serakah-curhatan-ibu-ini-viral |
-| `trip-4.jpg` | https://siopen.balangankab.go.id/products/zealfina-audio-sound-system |
-| `trip-5.jpg` | https://kukarkab.go.id/berita/2783/Warga-Perangat-Baru-Ikuti-Tabligh-Akbar-Se-Kecamatan-Marangkayu |
-| `trip-6.jpg` | https://www.mbizmarket.co.id/catalog/detail/sound-system-keperluan-event-and-acara-4099796-7244712.html |
-
-### FAQ (#faq)
-
-| Filename | Source |
-|---|---|
-| `faq.jpg` | [Pikiran Rakyat](https://assets.pikiran-rakyat.com/crop/0x0%3A0x0/x/photo/2022/06/26/1206877309.jpg) |
-
-### Kontak (#visit)
-
-| Filename | Source |
-|---|---|
-| `visit-gudang.jpg` | [Provost](https://www.provost.fr/fr/media/1000x800/116-img20200611113531.jpg) |
 ---
 © 2026 Tim Baogoo, SMKN 1 Cibinong. Baogoo Skilled Student Community.
