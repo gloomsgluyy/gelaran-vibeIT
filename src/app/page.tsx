@@ -31,7 +31,7 @@ export default function HomePage() {
 <a className="skip" href="#main">Lewati ke konten</a>
 
 <header id="navigation" className="nav" data-8b-section="navigation">
-  <a className="nav-logo" href="#opening" aria-label="Gelaran, kembali ke atas"><Image src="/logo-nav.png" alt="Gelaran" width={73} height={64} sizes="73px" priority /></a>
+  <a className="nav-logo" href="#opening" aria-label="Gelaran, kembali ke atas"><Image src="/logo-nav.png" alt="Gelaran" width={73} height={64} sizes="73px" priority decoding="async" /></a>
   <nav id="nav-links" className="nav-links" aria-label="Utama" data-lenis-prevent>
     <ul>
       <li><a className="m-link-2" href="#kit">Katalog</a></li>
@@ -52,7 +52,7 @@ export default function HomePage() {
   <div className="op-track"><div className="op-stage">
     <div className="op-window">
       <div className="op-zoom"><div className="op-intro"><div className="op-drift">
-        <Image src="/images/hero.jpg" style={{ background: '#262626' }} className="op-photo" alt="Tenda, kursi, dan meja hajatan Gelaran terpasang rapi di lokasi acara" width={1600} height={1200} sizes="(max-width: 760px) 100vw, 55vw" priority />
+        <Image src="/images/hero.jpg" style={{ background: '#262626' }} className="op-photo" alt="Tenda, kursi, dan meja hajatan Gelaran terpasang rapi di lokasi acara" width={1600} height={1200} sizes="(max-width: 760px) 100vw, 55vw" priority decoding="async" />
       </div></div></div>
       <div className="op-shade"></div>
       
@@ -89,7 +89,7 @@ export default function HomePage() {
     </div>
     <ol className="kit-cards">
       <li id="kit-tents" className="kit-card m-surface">
-        <div className="kit-card__media"><Image src="/images/kit-tenda.jpg" style={{ background: '#26260c' }} alt="Tenda 4x6 meter lengkap dengan tiang dan terpal" width={1600} height={2400} sizes="(max-width: 760px) 92vw, 35vw" /></div>
+        <div className="kit-card__media"><Image src="/images/kit-tenda.jpg" style={{ background: '#26260c' }} alt="Tenda 4x6 meter lengkap dengan tiang dan terpal" width={1600} height={2400} sizes="(max-width: 760px) 92vw, 35vw" loading="eager" decoding="async" /></div>
         <div className="kit-card__body">
           <h3 className="kit-card__title m-text-4">Tenda</h3>
           <p className="m-text-7">Tenda 4x6 meter, muat sekitar 24 kursi, lengkap dengan tiang dan terpal.</p>
@@ -98,7 +98,7 @@ export default function HomePage() {
         <a className="m-round kit-card__go" href="#visit" aria-label="Pesan tenda"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6" /></svg></a>
       </li>
       <li id="kit-sleep" className="kit-card m-surface">
-        <div className="kit-card__media"><Image src="/images/kit-kursi.jpg" style={{ background: '#c0c08c' }} alt="Deretan kursi plastik dan kursi lipat tertata rapi" width={1600} height={2400} sizes="(max-width: 760px) 92vw, 35vw" /></div>
+        <div className="kit-card__media"><Image src="/images/kit-kursi.jpg" style={{ background: '#c0c08c' }} alt="Deretan kursi plastik dan kursi lipat tertata rapi" width={1600} height={2400} sizes="(max-width: 760px) 92vw, 35vw" loading="eager" decoding="async" /></div>
         <div className="kit-card__body">
           <h3 className="kit-card__title m-text-4">Kursi</h3>
           <p className="m-text-7">Kursi plastik dan kursi lipat, jumlahnya dihitung dari jumlah tamu.</p>
@@ -107,7 +107,7 @@ export default function HomePage() {
         <a className="m-round kit-card__go" href="#visit" aria-label="Pesan kursi"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6" /></svg></a>
       </li>
       <li id="kit-packs" className="kit-card m-surface">
-        <div className="kit-card__media"><Image src="/images/kit-meja.jpg" style={{ background: '#595940' }} alt="Meja panjang dengan taplak rapi untuk prasmanan dan tamu" width={1600} height={2400} sizes="(max-width: 760px) 92vw, 35vw" /></div>
+        <div className="kit-card__media"><Image src="/images/kit-meja.jpg" style={{ background: '#595940' }} alt="Meja panjang dengan taplak rapi untuk prasmanan dan tamu" width={1600} height={2400} sizes="(max-width: 760px) 92vw, 35vw" loading="eager" decoding="async" /></div>
         <div className="kit-card__body">
           <h3 className="kit-card__title m-text-4">Meja</h3>
           <p className="m-text-7">Meja panjang yang muat delapan tamu, cocok untuk prasmanan dan tamu undangan.</p>
@@ -116,7 +116,7 @@ export default function HomePage() {
         <a className="m-round kit-card__go" href="#visit" aria-label="Pesan meja"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6" /></svg></a>
       </li>
       <li id="kit-cook" className="kit-card m-surface">
-        <div className="kit-card__media"><Image src="/images/kit-sound.jpg" style={{ background: '#f3f3f3' }} alt="Perangkat speaker, mikrofon, dan sound system hajatan" width={1600} height={2200} sizes="(max-width: 760px) 92vw, 35vw" /></div>
+        <div className="kit-card__media"><Image src="/images/kit-sound.jpg" style={{ background: '#f3f3f3' }} alt="Perangkat speaker, mikrofon, dan sound system hajatan" width={1600} height={2200} sizes="(max-width: 760px) 92vw, 35vw" loading="eager" decoding="async" /></div>
         <div className="kit-card__body">
           <h3 className="kit-card__title m-text-4">Sound system</h3>
           <p className="m-text-7">Speaker, mikrofon, dan kabel, dites di lokasi sebelum acara dimulai.</p>
@@ -125,7 +125,7 @@ export default function HomePage() {
         <a className="m-round kit-card__go" href="#visit" aria-label="Pesan sound system"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6" /></svg></a>
       </li>
       <li id="kit-boots" className="kit-card m-surface">
-        <div className="kit-card__media"><Image src="/images/kit-karpet.jpg" style={{ background: '#f3f3f3' }} alt="Hamparan karpet dan tikar bersih untuk pengajian dan lesehan" width={1600} height={2400} sizes="(max-width: 760px) 92vw, 35vw" /></div>
+        <div className="kit-card__media"><Image src="/images/kit-karpet.jpg" style={{ background: '#f3f3f3' }} alt="Hamparan karpet dan tikar bersih untuk pengajian dan lesehan" width={1600} height={2400} sizes="(max-width: 760px) 92vw, 35vw" loading="eager" decoding="async" /></div>
         <div className="kit-card__body">
           <h3 className="kit-card__title m-text-4">Karpet</h3>
           <p className="m-text-7">Karpet dan tikar untuk pengajian dan acara lesehan.</p>
@@ -134,7 +134,7 @@ export default function HomePage() {
         <a className="m-round kit-card__go" href="#visit" aria-label="Pesan karpet"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 12h13M13 6l6 6-6 6" /></svg></a>
       </li>
       <li id="kit-shells" className="kit-card m-surface">
-        <div className="kit-card__media"><Image src="/images/kit-prasmanan.jpg" style={{ background: '#402626' }} alt="Peralatan prasmanan lengkap dengan meja saji dan penghangat" width={1600} height={2400} sizes="(max-width: 760px) 92vw, 35vw" /></div>
+        <div className="kit-card__media"><Image src="/images/kit-prasmanan.jpg" style={{ background: '#402626' }} alt="Peralatan prasmanan lengkap dengan meja saji dan penghangat" width={1600} height={2400} sizes="(max-width: 760px) 92vw, 35vw" loading="eager" decoding="async" /></div>
         <div className="kit-card__body">
           <h3 className="kit-card__title m-text-4">Alat prasmanan</h3>
           <p className="m-text-7">Meja saji, penghangat, dan peralatan makan untuk tamu.</p>
@@ -159,7 +159,7 @@ export default function HomePage() {
   </div>
   <ul className="packs-grid">
     <li className="pack m-surface-2">
-      <div className="pack__media"><Image src="/images/pack-syukuran.jpg" style={{ background: '#262626' }} alt="Paket syukuran kecil dengan tenda 4x6 meter, kursi, meja, dan karpet" width={1600} height={1067} sizes="(max-width: 760px) 92vw, 45vw" /></div>
+      <div className="pack__media"><Image src="/images/pack-syukuran.jpg" style={{ background: '#262626' }} alt="Paket syukuran kecil dengan tenda 4x6 meter, kursi, meja, dan karpet" width={1600} height={1067} sizes="(max-width: 760px) 92vw, 45vw" decoding="async" /></div>
       <div className="pack__body">
         <h3 className="m-text-4">Syukuran kecil</h3>
         <ul className="pack__items">
@@ -176,7 +176,7 @@ export default function HomePage() {
       </div>
     </li>
     <li className="pack m-surface-2">
-      <div className="pack__media"><Image src="/images/pack-pengajian.jpg" style={{ background: '#8c8c8c' }} alt="Paket pengajian dengan 3 tenda, 50 kursi, meja, dan karpet" width={1600} height={1067} sizes="(max-width: 760px) 92vw, 45vw" /></div>
+      <div className="pack__media"><Image src="/images/pack-pengajian.jpg" style={{ background: '#8c8c8c' }} alt="Paket pengajian dengan 3 tenda, 50 kursi, meja, dan karpet" width={1600} height={1067} sizes="(max-width: 760px) 92vw, 45vw" decoding="async" /></div>
       <div className="pack__body">
         <h3 className="m-text-4">Pengajian</h3>
         <ul className="pack__items">
@@ -193,7 +193,7 @@ export default function HomePage() {
       </div>
     </li>
     <li className="pack m-surface-2">
-      <div className="pack__media"><Image src="/images/pack-kitanan.jpg" style={{ background: '#737340' }} alt="Paket khitanan dengan 5 tenda, 105 kursi, meja, dan sound system" width={1600} height={1067} sizes="(max-width: 760px) 92vw, 45vw" /></div>
+      <div className="pack__media"><Image src="/images/pack-kitanan.jpg" style={{ background: '#737340' }} alt="Paket khitanan dengan 5 tenda, 105 kursi, meja, dan sound system" width={1600} height={1067} sizes="(max-width: 760px) 92vw, 45vw" decoding="async" /></div>
       <div className="pack__body">
         <h3 className="m-text-4">Khitanan</h3>
         <ul className="pack__items">
@@ -210,7 +210,7 @@ export default function HomePage() {
       </div>
     </li>
     <li className="pack m-surface-2">
-      <div className="pack__media"><Image src="/images/pack-pernikahan.jpg" style={{ background: '#d9d9d9' }} alt="Paket pernikahan dengan 10 tenda, 220 kursi, meja, dan sound system" width={1600} height={1067} sizes="(max-width: 760px) 92vw, 45vw" /></div>
+      <div className="pack__media"><Image src="/images/pack-pernikahan.jpg" style={{ background: '#d9d9d9' }} alt="Paket pernikahan dengan 10 tenda, 220 kursi, meja, dan sound system" width={1600} height={1067} sizes="(max-width: 760px) 92vw, 45vw" decoding="async" /></div>
       <div className="pack__body">
         <h3 className="m-text-4">Pernikahan</h3>
         <ul className="pack__items">
@@ -261,9 +261,9 @@ export default function HomePage() {
 <section id="fitting" className="fitting" data-8b-section="fitting" aria-labelledby="fitting-title">
   <div className="fit-grid">
     <div className="fit-frame">
-      <figure className="fit-photo"><Image src="/images/fit-denah.jpg" style={{ background: '#d9d9d9' }} alt="Tim Gelaran mengecek ukuran lokasi dan denah pemasangan tenda" width={1600} height={1943} sizes="(max-width: 760px) 92vw, 45vw" /></figure>
-      <figure className="fit-photo"><Image src="/images/fit-kursi.jpg" style={{ background: '#0c2626' }} alt="Penataan barisan kursi tamu sesuai jumlah undangan" width={1600} height={2400} sizes="(max-width: 760px) 92vw, 45vw" /></figure>
-      <figure className="fit-photo"><Image src="/images/fit-sound.jpg" style={{ background: '#f3f3f3' }} alt="Pengecekan suara mikrofon dan speaker di lokasi sebelum acara" width={1600} height={2589} sizes="(max-width: 760px) 92vw, 45vw" /></figure>
+      <figure className="fit-photo"><Image src="/images/fit-denah.jpg" style={{ background: '#d9d9d9' }} alt="Tim Gelaran mengecek ukuran lokasi dan denah pemasangan tenda" width={1600} height={1943} sizes="(max-width: 760px) 92vw, 45vw" loading="eager" decoding="async" /></figure>
+      <figure className="fit-photo"><Image src="/images/fit-kursi.jpg" style={{ background: '#0c2626' }} alt="Penataan barisan kursi tamu sesuai jumlah undangan" width={1600} height={2400} sizes="(max-width: 760px) 92vw, 45vw" loading="eager" decoding="async" /></figure>
+      <figure className="fit-photo"><Image src="/images/fit-sound.jpg" style={{ background: '#f3f3f3' }} alt="Pengecekan suara mikrofon dan speaker di lokasi sebelum acara" width={1600} height={2589} sizes="(max-width: 760px) 92vw, 45vw" loading="eager" decoding="async" /></figure>
     </div>
     <div className="fit-copy">
       <div className="fit-head">
@@ -300,49 +300,49 @@ export default function HomePage() {
         <p className="care-step m-text-5">Pengecekan 1 dari 6</p>
         <h3 className="m-text-6">Bersih</h3>
         <p className="m-text-7">Kursi dan meja dilap, terpal tenda dicuci.</p>
-        <div className="care-photo"><Image src="/images/care-bersih.jpg" style={{ background: '#262626' }} alt="Pengecekan kebersihan kursi, meja, dan terpal tenda" width={1000} height={667} sizes="(max-width: 760px) 85vw, 42vw" /></div>
+        <div className="care-photo"><Image src="/images/care-bersih.jpg" style={{ background: '#262626' }} alt="Pengecekan kebersihan kursi, meja, dan terpal tenda" width={1000} height={667} sizes="(max-width: 760px) 85vw, 42vw" loading="eager" decoding="async" /></div>
       </li>
       <li className="care-panel care-panel--photo m-surface">
         <span className="care-tick" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg></span>
         <p className="care-step m-text-5">Pengecekan 2 dari 6</p>
         <h3 className="m-text-6">Kering</h3>
         <p className="m-text-7">Terpal dijemur sampai benar-benar kering supaya tidak berjamur.</p>
-        <div className="care-photo"><Image src="/images/care-kering.jpg" style={{ background: '#c0d9d9' }} alt="Penjemuran terpal tenda hingga kering agar tidak berjamur" width={1600} height={1067} sizes="(max-width: 760px) 85vw, 42vw" /></div>
+        <div className="care-photo"><Image src="/images/care-kering.jpg" style={{ background: '#c0d9d9' }} alt="Penjemuran terpal tenda hingga kering agar tidak berjamur" width={1600} height={1067} sizes="(max-width: 760px) 85vw, 42vw" loading="eager" decoding="async" /></div>
       </li>
       <li className="care-panel care-panel--photo m-surface">
         <span className="care-tick" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg></span>
         <p className="care-step m-text-5">Pengecekan 3 dari 6</p>
         <h3 className="m-text-6">Rangka lengkap</h3>
         <p className="m-text-7">Tiang dan sambungan dihitung dan diperiksa dari karat.</p>
-        <div className="care-photo"><Image src="/images/care-rangka.jpg" style={{ background: '#262626' }} alt="Pemeriksaan kelengkapan tiang dan sambungan rangka tenda bebas karat" width={1000} height={667} sizes="(max-width: 760px) 85vw, 42vw" /></div>
+        <div className="care-photo"><Image src="/images/care-rangka.jpg" style={{ background: '#262626' }} alt="Pemeriksaan kelengkapan tiang dan sambungan rangka tenda bebas karat" width={1000} height={667} sizes="(max-width: 760px) 85vw, 42vw" loading="eager" decoding="async" /></div>
       </li>
       <li className="care-panel care-panel--photo m-surface">
         <span className="care-tick" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg></span>
         <p className="care-step m-text-5">Pengecekan 4 dari 6</p>
         <h3 className="m-text-6">Terpal tanpa bocor</h3>
         <p className="m-text-7">Terpal dicek dari dalam, sobekan kecil ditambal sebelum disewakan.</p>
-        <div className="care-photo"><Image src="/images/care-terpal.jpg" style={{ background: '#405973' }} alt="Pengecekan terpal tenda dari dalam untuk memastikan tidak bocor" width={1000} height={667} sizes="(max-width: 760px) 85vw, 42vw" /></div>
+        <div className="care-photo"><Image src="/images/care-terpal.jpg" style={{ background: '#405973' }} alt="Pengecekan terpal tenda dari dalam untuk memastikan tidak bocor" width={1000} height={667} sizes="(max-width: 760px) 85vw, 42vw" loading="eager" decoding="async" /></div>
       </li>
       <li className="care-panel care-panel--photo m-surface">
         <span className="care-tick" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg></span>
         <p className="care-step m-text-5">Pengecekan 5 dari 6</p>
         <h3 className="m-text-6">Kabel aman</h3>
         <p className="m-text-7">Kabel dan stopkontak sound system dites supaya aman dipakai.</p>
-        <div className="care-photo"><Image src="/images/care-kabel.jpg" style={{ background: '#d9d9d9' }} alt="Pemeriksaan keamanan kabel dan stopkontak sound system" width={1600} height={2031} sizes="(max-width: 760px) 85vw, 42vw" /></div>
+        <div className="care-photo"><Image src="/images/care-kabel.jpg" style={{ background: '#d9d9d9' }} alt="Pemeriksaan keamanan kabel dan stopkontak sound system" width={1600} height={2031} sizes="(max-width: 760px) 85vw, 42vw" loading="eager" decoding="async" /></div>
       </li>
       <li className="care-panel care-panel--photo m-surface">
         <span className="care-tick" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg></span>
         <p className="care-step m-text-5">Pengecekan 6 dari 6</p>
         <h3 className="m-text-6">Diperbaiki</h3>
         <p className="m-text-7">Kursi goyah atau meja retak diperbaiki atau diganti.</p>
-        <div className="care-photo"><Image src="/images/care-perbaikan.jpg" style={{ background: '#8c7373' }} alt="Perbaikan dan pengecekan kestabilan kursi serta meja di gudang" width={1600} height={1066} sizes="(max-width: 760px) 85vw, 42vw" /></div>
+        <div className="care-photo"><Image src="/images/care-perbaikan.jpg" style={{ background: '#8c7373' }} alt="Perbaikan dan pengecekan kestabilan kursi serta meja di gudang" width={1600} height={1066} sizes="(max-width: 760px) 85vw, 42vw" loading="eager" decoding="async" /></div>
       </li>
     </ol>
   </div>
 </section>
 
 <section id="routes" className="routes" data-8b-section="routes" aria-labelledby="routes-title">
-  <figure className="routes-photo" data-8b-motion="window"><Image src="/images/route-kirim.jpg" style={{ background: '#c0c0d9' }} alt="Armada angkut perlengkapan tenda dan kursi menuju lokasi acara" width={1600} height={1067} sizes="(max-width: 760px) 92vw, 42vw" /></figure>
+  <figure className="routes-photo" data-8b-motion="window"><Image src="/images/route-kirim.jpg" style={{ background: '#c0c0d9' }} alt="Armada angkut perlengkapan tenda dan kursi menuju lokasi acara" width={1600} height={1067} sizes="(max-width: 760px) 92vw, 42vw" decoding="async" /></figure>
   <div className="routes-copy">
     <h2 id="routes-title" className="m-text-2" data-8b-motion="rise">Kami antar sampai lokasi Anda.</h2>
     <p className="routes-intro m-text-7">Ongkos antar dan pasang menyesuaikan jarak dari gudang kami di Cipayung, Depok:</p>
@@ -368,30 +368,30 @@ export default function HomePage() {
   </div>
   <div className="trips-stage">
     <ul className="trips-grid">
-      <li className="trips-cell"><Image src="/images/trip-1.jpg" style={{ background: '#f3f3f3' }} alt="Dokumentasi acara hajatan pelanggan Gelaran" width={1600} height={2133} sizes="(max-width: 760px) 50vw, 33vw" /></li>
+      <li className="trips-cell"><Image src="/images/trip-1.jpg" style={{ background: '#f3f3f3' }} alt="Dokumentasi acara hajatan pelanggan Gelaran" width={1600} height={2133} sizes="(max-width: 760px) 50vw, 33vw" loading="eager" decoding="async" /></li>
       <li className="trips-cell trips-cell--quote m-surface">
         <blockquote>
           <p className="trips-quote m-text-4">“Tenda datang sehari sebelumnya, dipasang rapi banget sampai karpetnya juga bersih wangi.”</p>
           <footer className="m-text-7">Ibu Ratna, Pengajian Keluarga</footer>
         </blockquote>
       </li>
-      <li className="trips-cell"><Image src="/images/trip-2.jpg" style={{ background: '#262640' }} alt="Dokumentasi area tamu dan prasmanan acara pelanggan" width={1600} height={1067} sizes="(max-width: 760px) 50vw, 33vw" /></li>
+      <li className="trips-cell"><Image src="/images/trip-2.jpg" style={{ background: '#262640' }} alt="Dokumentasi area tamu dan prasmanan acara pelanggan" width={1600} height={1067} sizes="(max-width: 760px) 50vw, 33vw" loading="eager" decoding="async" /></li>
       <li className="trips-cell trips-cell--quote m-surface">
         <blockquote>
           <p className="trips-quote m-text-4">“Hitungan kursinya pas, sound system jernih dari depan sampai ujung gang. Nggak perlu repot ngurus apa-apa.”</p>
           <footer className="m-text-7">Pak Hendra, Khitanan Putra</footer>
         </blockquote>
       </li>
-      <li className="trips-cell trips-cell--centre"><Image src="/images/trip-centre.jpg" style={{ background: '#262626' }} alt="Dokumentasi keseluruhan tenda dan tata letak acara hajatan Gelaran" width={1600} height={900} sizes="100vw" /></li>
-      <li className="trips-cell"><Image src="/images/trip-4.jpg" style={{ background: '#d9d9d9' }} alt="Dokumentasi detail penataan kursi tamu di bawah tenda" width={1600} height={2000} sizes="(max-width: 760px) 50vw, 33vw" /></li>
-      <li className="trips-cell"><Image src="/images/trip-5.jpg" style={{ background: '#d9d9d9' }} alt="Dokumentasi suasana acara malam hari di bawah tenda Gelaran" width={1600} height={900} sizes="(max-width: 760px) 50vw, 33vw" /></li>
+      <li className="trips-cell trips-cell--centre"><Image src="/images/trip-centre.jpg" style={{ background: '#262626' }} alt="Dokumentasi keseluruhan tenda dan tata letak acara hajatan Gelaran" width={1600} height={900} sizes="100vw" loading="eager" decoding="async" /></li>
+      <li className="trips-cell"><Image src="/images/trip-4.jpg" style={{ background: '#d9d9d9' }} alt="Dokumentasi detail penataan kursi tamu di bawah tenda" width={1600} height={2000} sizes="(max-width: 760px) 50vw, 33vw" loading="eager" decoding="async" /></li>
+      <li className="trips-cell"><Image src="/images/trip-5.jpg" style={{ background: '#d9d9d9' }} alt="Dokumentasi suasana acara malam hari di bawah tenda Gelaran" width={1600} height={900} sizes="(max-width: 760px) 50vw, 33vw" loading="eager" decoding="async" /></li>
       <li className="trips-cell trips-cell--quote m-surface">
         <blockquote>
           <p className="trips-quote m-text-4">“Selesai acara langsung dibongkar rapi malam itu juga. Harga di kalkulator sama persis dengan tagihan akhir.”</p>
           <footer className="m-text-7">Mbak Sari &amp; Mas Dimas, Pernikahan</footer>
         </blockquote>
       </li>
-      <li className="trips-cell"><Image src="/images/trip-6.jpg" style={{ background: '#c0c0c0' }} alt="Dokumentasi tim Gelaran setelah pemasangan perlengkapan acara" width={1600} height={1067} sizes="(max-width: 760px) 50vw, 33vw" /></li>
+      <li className="trips-cell"><Image src="/images/trip-6.jpg" style={{ background: '#c0c0c0' }} alt="Dokumentasi tim Gelaran setelah pemasangan perlengkapan acara" width={1600} height={1067} sizes="(max-width: 760px) 50vw, 33vw" loading="eager" decoding="async" /></li>
     </ul>
   </div>
 </section>
@@ -399,7 +399,7 @@ export default function HomePage() {
 <section id="faq" className="faq" data-8b-section="faq" aria-labelledby="faq-title">
   <div className="faq-side">
     <h2 id="faq-title" className="m-text-2" data-8b-motion="rise">Pertanyaan yang sering muncul</h2>
-    <figure className="faq-photo" data-8b-motion="window"><Image src="/images/faq.jpg" style={{ background: '#26260c' }} alt="Tenda hajatan Gelaran terpasang kokoh melindungi area acara" width={1600} height={1067} sizes="(max-width: 760px) 92vw, 45vw" /></figure>
+    <figure className="faq-photo" data-8b-motion="window"><Image src="/images/faq.jpg" style={{ background: '#26260c' }} alt="Tenda hajatan Gelaran terpasang kokoh melindungi area acara" width={1600} height={1067} sizes="(max-width: 760px) 92vw, 45vw" decoding="async" /></figure>
   </div>
   <div className="faq-list">
     <details className="faq-item m-surface">
@@ -430,7 +430,7 @@ export default function HomePage() {
 </section>
 
 <section id="visit" className="visit" data-8b-section="visit" aria-labelledby="visit-title">
-  <div className="visit-frame"><div className="visit-zoom"><Image src="/images/visit-gudang.jpg" style={{ background: '#c0c0a6' }} alt="Gudang penyimpanan perlengkapan sewa tenda dan kursi Gelaran" width={1600} height={1067} sizes="100vw" /></div></div>
+  <div className="visit-frame"><div className="visit-zoom"><Image src="/images/visit-gudang.jpg" style={{ background: '#c0c0a6' }} alt="Gudang penyimpanan perlengkapan sewa tenda dan kursi Gelaran" width={1600} height={1067} sizes="100vw" decoding="async" /></div></div>
   <div className="visit-card m-surface">
     <h2 id="visit-title" className="m-text-2">Datang atau hubungi kami.</h2>
     <dl className="visit-details">
@@ -465,7 +465,7 @@ export default function HomePage() {
       <li><a className="m-link-3" href="#visit">Privasi</a></li>
     </ul>
   </div>
-  <div className="foot-brand"><Image src="/logo-footer.png" alt="Gelaran: Kami yang gelar, Anda yang sambut." width={1000} height={294} sizes="(max-width: 760px) 88vw, 720px" /></div>
+  <div className="foot-brand"><Image src="/logo-footer.png" alt="Gelaran: Kami yang gelar, Anda yang sambut." width={1000} height={294} sizes="(max-width: 760px) 88vw, 720px" decoding="async" /></div>
   <div className="foot-legal m-text-8">
     <p>© 2026 Baogoo Skilled Student Comunity.</p>
   </div>
