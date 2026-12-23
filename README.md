@@ -2,7 +2,8 @@
 
 **Gelaran** adalah website landing page sekaligus kalkulator kebutuhan acara yang dirancang khusus untuk **pelaku usaha rental perlengkapan hajatan** (sewa tenda, kursi, meja, sound system, karpet, dan alat prasmanan).
 
-https://github.com/user-attachments/assets/f242c15d-ccf5-4b0c-a3ea-a5a7aba0bbf5
+<img width="460" height="220" alt="ScreenRecording2026-12-23170018-ezgif com-video-to-gif-converter (1)" src="https://github.com/user-attachments/assets/6aded1cb-3ec3-4f15-98d5-9772dd52730a" />
+
 
 **Website Demo:** https://gelaran-vibeit.vercel.app
 
