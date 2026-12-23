@@ -382,7 +382,7 @@ export default function HomePage() {
           <footer className="m-text-7">Pak Hendra, Khitanan Putra</footer>
         </blockquote>
       </li>
-      <li className="trips-cell trips-cell--centre"><Image src="/images/trip-centre.jpg" style={{ background: '#262626' }} alt="Dokumentasi keseluruhan tenda dan tata letak acara hajatan Gelaran" width={1600} height={900} sizes="100vw" loading="eager" decoding="async" /></li>
+      <li className="trips-cell trips-cell--centre"><Image src="/images/trip-7.jpg" style={{ background: '#262626' }} alt="Dokumentasi keseluruhan tenda dan tata letak acara hajatan Gelaran" width={1600} height={900} sizes="100vw" loading="eager" decoding="async" /></li>
       <li className="trips-cell"><Image src="/images/trip-4.jpg" style={{ background: '#d9d9d9' }} alt="Dokumentasi detail penataan kursi tamu di bawah tenda" width={1600} height={2000} sizes="(max-width: 760px) 50vw, 33vw" loading="eager" decoding="async" /></li>
       <li className="trips-cell"><Image src="/images/trip-5.jpg" style={{ background: '#d9d9d9' }} alt="Dokumentasi suasana acara malam hari di bawah tenda Gelaran" width={1600} height={900} sizes="(max-width: 760px) 50vw, 33vw" loading="eager" decoding="async" /></li>
       <li className="trips-cell trips-cell--quote m-surface">
