@@ -6,8 +6,8 @@
 
 Website ini dibuat untuk membantu penyedia jasa rental perlengkapan acara dalam:
 
-1. **Membangun Branding yang Kredibel & Profesional**
-   Menampilkan katalog barang, pilihan paket siap pakai, standar pengecekan kualitas, hingga dokumentasi acara dalam satu halaman yang rapi dan mudah dipercaya calon klien.
+1. **Membangun Branding & First Impression yang Kuat**
+   Kami sangat memperhatikan **First Impression** pengunjung—tampilan, tipografi, hingga transisi animasi dimaksimalkan agar terasa unik, berkarakter, dan rapi. Jadi selain menyampaikan informasi lengkap (katalog barang, pilihan paket, standar pengecekan kualitas, hingga dokumentasi acara), kualitas website itu sendiri langsung meningkatkan kredibilitas dan kepercayaan calon klien terhadap brand.
 2. **Menjangkau Lebih Banyak Calon Klien**
    Memudahkan orang menemukan layanan rental melalui web dengan informasi yang langsung jelas (area layanan, estimasi ongkos antar, alur pemesanan, dan FAQ).
 3. **Mempercepat Proses Tanya Jawab di WhatsApp**
