@@ -1,6 +1,12 @@
+
+
+
+
 # Gelaran — Website & Kalkulator Sewa Perlengkapan Hajatan
 
 **Gelaran** adalah website landing page sekaligus kalkulator kebutuhan acara yang dirancang khusus untuk **pelaku usaha rental perlengkapan hajatan** (sewa tenda, kursi, meja, sound system, karpet, dan alat prasmanan).
+
+https://github.com/user-attachments/assets/f242c15d-ccf5-4b0c-a3ea-a5a7aba0bbf5
 
 ## Tujuan Pembuatan
 
