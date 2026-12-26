@@ -4,8 +4,8 @@
 
 <img src=".github/preview.gif" alt="Preview Website Gelaran" width="100%" />
 
+| | |
 |---|---|
-|  |  |
 | **Dibuat untuk** | Kompetisi VibeIT 2026 (Vibe Coding Landing Page UMKM), Informatics Expo UII |
 | **Website demo** | https://gelaran-vibeit.vercel.app |
 | **Video demo** | [ISI: tautan YouTube] |
@@ -13,8 +13,8 @@
 ## Tim
 
 
+| | |
 |---|---|
-|  |  |
 | **Nama tim** | Baogoo |
 | **Sekolah** | SMKN 1 Cibinong |
 | **Ketua tim** | Sangkara Guntur |
