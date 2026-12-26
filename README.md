@@ -11,7 +11,8 @@
 
 ## Tim
 
-|  |  |
+
+|---|---|
 | **Nama tim** | Baogoo |
 | **Sekolah** | SMKN 1 Cibinong |
 | **Ketua tim** | Sangkara Guntur |
